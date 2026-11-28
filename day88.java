@@ -1,15 +1,19 @@
+import java.util.Scanner;
+
 public class day88 {
     
-    // Method void
-    static void tampilkanNama() {
-        System.out.println("Nama saya Andi");
-        System.out.println("Saya mahasiswa");
+    static void tampilkanNama(String nama) {
+        System.out.println("Nama mahasiswa: " + nama);
     }
 
     public static void main(String[] args) {
 
-        // Memanggil method
-        tampilkanNama();
+        Scanner input = new Scanner(System.in);
+
+        System.out.print("Masukkan nama: ");
+        String nama = input.nextLine();
+
+        tampilkanNama(nama);
 
     }
 }
